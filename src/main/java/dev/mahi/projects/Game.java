@@ -36,6 +36,10 @@ class Game {
         return maxAttempts - attempts;
     }
 
+    public int getAttempts() {
+        return attempts;
+    }
+
     public int getSecret() {
         return secret;
     }

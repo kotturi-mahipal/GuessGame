@@ -60,7 +60,8 @@ public class ConsoleUI {
             int guess = readInt(sc, "Enter your guess: ");
             GuessResult result = game.makeGuess(guess);
             if (result.getResultType() == GuessResultType.CORRECT) {
-                System.out.println("You've won the game!");
+                System.out.println("Congratulations! You've won the game!");
+                System.out.println("You have guessed the correct number in " + game.getAttempts() + " attempts.");
                 break;
             } else if (result.getResultType() == GuessResultType.TOO_HIGH) {
                 System.out.println("The number is too high! You have " + game.getRemainingAttempts() + " attempts left.");
